@@ -1,0 +1,27 @@
+# 原始数据与清洗后的大数据集
+data/
+**/cleaned/
+*.csv
+!**/output/*.csv
+
+# 数据库与运行时文件
+*.db
+*.sqlite3
+metastore_db/
+derby.log
+
+# 环境安装包与缓存
+*.tar.gz
+*.tgz
+*.msi
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
